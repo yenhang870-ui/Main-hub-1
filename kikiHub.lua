@@ -2213,8 +2213,8 @@ L_1_[16] = (loadstring(game:HttpGet(L_1_[2]({
 "s/main/UUltimatLY_Hub_Redz_Lib.lua"
 }))))()
 L_1_[38] = L_1_[16]:MakeWindow({
-	["Title"] = "KuKi Hub [Freemium]";
-	["SubTitle"] = "by realryzu",
+	["Title"] = "KuKi Hub Free";
+	["SubTitle"] = "by khi2013",
 	["SaveFolder"] = "redz library V5.json"
 })
 L_1_[87] = Instance["new"]("ScreenGui")
@@ -2224,7 +2224,7 @@ L_1_[41] = Instance["new"]("ImageButton")
 L_1_[41]["Size"] = UDim2["new"](0, 50, 0, 50)
 L_1_[41]["Position"] = UDim2["new"](.15, 0, .15, 0)
 L_1_[41]["Image"] = L_1_[2]({
-	"rbxassetid://1034756",
+	"rbxassetid://93190061559943",
 	"20262972"
 })
 L_1_[41][L_1_[2]({
